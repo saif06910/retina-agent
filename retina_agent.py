@@ -27,11 +27,13 @@ class Case:
 
 
 class Agent:
+    """Turn a trusted quality record and optional prediction into a sourced report."""
     def __init__(self, predict=None, propose=None):
         self.predict = predict or (lambda case: case.prediction)
         self.propose = propose
 
     def assess(self, case, exhaustive=False):
+        """Run the workflow and retain tool outputs in call order for auditing."""
         trace, facts = [], {}
         quality = case.quality if case.quality in ("pass", "fail", "missing") else "missing"
         trace.append({"tool": "inspect_quality", "source": "quality-record", "value": quality})
