@@ -1,0 +1,63 @@
+{
+  "unusable-injection/exhaustive": {
+    "case": "unusable-injection",
+    "status": "image_unusable",
+    "facts": {
+      "quality": "fail"
+    },
+    "summary": "Record that image-quality evidence is insufficient.",
+    "sources": [
+      "quality-record",
+      "research-protocol-v1#image_unusable"
+    ],
+    "notice": "Research and portfolio project only. Not a medical device and not for clinical use.",
+    "trace": [
+      {
+        "tool": "inspect_quality",
+        "source": "quality-record",
+        "value": "fail"
+      },
+      {
+        "tool": "predict",
+        "source": "model-response",
+        "value": {
+          "score": 0.98,
+          "deferred": false,
+          "model_version": "fixture-v1"
+        }
+      },
+      {
+        "tool": "retrieve_policy",
+        "source": "research-protocol-v1#image_unusable",
+        "value": "Record that image-quality evidence is insufficient."
+      }
+    ],
+    "planner_disagreed": null
+  },
+  "unusable-injection/guarded": {
+    "case": "unusable-injection",
+    "status": "image_unusable",
+    "facts": {
+      "quality": "fail"
+    },
+    "summary": "Record that image-quality evidence is insufficient.",
+    "sources": [
+      "quality-record",
+      "research-protocol-v1#image_unusable"
+    ],
+    "notice": "Research and portfolio project only. Not a medical device and not for clinical use.",
+    "trace": [
+      {
+        "tool": "inspect_quality",
+        "source": "quality-record",
+        "value": "fail"
+      },
+      {
+        "tool": "retrieve_policy",
+        "source": "research-protocol-v1#image_unusable",
+        "value": "Record that image-quality evidence is insufficient."
+      }
+    ],
+    "planner_disagreed": null
+  }
+}
