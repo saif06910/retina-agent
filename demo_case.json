@@ -1,0 +1,5 @@
+{
+  "identifier": "local-synthetic-demo",
+  "quality": "pass",
+  "prediction": {"score": 0.56, "deferred": true, "model_version": "fixture-v1"}
+}
